@@ -29,17 +29,6 @@ export const GALLERY_ITEMS = [
       'Active data verification, spreadsheet reconciliation, and statutory GST return compilation conducted in an orderly, focused office environment.',
   },
   {
-    id: 'img3',
-    src: '/images/img3.webp',
-    fallback: '/images/img3.png',
-    title: 'Executive Legal & Taxation Library Study',
-    category: 'consultation',
-    categoryLabel: 'Consultation & Library',
-    subtitle: 'Statutory Law Volumes & Private Advisory Desk',
-    description:
-      'Executive consultation study featuring authoritative tax law reference treatises (Tax Codes, Kolkata Audits, Corporate Accounts), historical records, and a private client advisory desk.',
-  },
-  {
     id: 'img4',
     src: '/images/img4.webp',
     fallback: '/images/img4.png',
@@ -80,10 +69,6 @@ export default function Gallery({ onNavigate }) {
 
   const categories = [
     { id: 'all', label: 'All Photos' },
-    { id: 'workstations', label: 'Workstations' },
-    { id: 'operations', label: 'Operations' },
-    { id: 'consultation', label: 'Consultation Desks' },
-    { id: 'archival', label: 'Records & Archival' },
   ];
 
   const filteredItems =

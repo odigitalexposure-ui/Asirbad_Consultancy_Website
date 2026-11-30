@@ -587,6 +587,91 @@ export default function Contact({ onNavigate, preselectedService = '' }) {
                   </div>
                 )}
               </div>
+
+              {/* Chamber Timing Card */}
+              <div className="mt-6 p-6 sm:p-8 rounded-xs bg-[#FFFFFF] border border-[#D8D6CE] shadow-lg card-gold-accent">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 mb-5 border-b border-[#E9E8E3]">
+                  <div>
+                    <div className="inline-flex items-center gap-2 mb-1">
+                      <span className="w-4 h-[1px] bg-[#B69A64]"></span>
+                      <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#B69A64]">
+                        Visiting Hours
+                      </span>
+                    </div>
+                    <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0B1D30]">
+                      Chamber Timing
+                    </h3>
+                  </div>
+
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xs bg-[#F8F6F0] border border-[#D8D6CE] text-[11px] font-semibold text-[#8F7441] uppercase tracking-wider self-start sm:self-auto">
+                    <svg
+                      className="w-3.5 h-3.5 text-[#B69A64]"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    Open All 7 Days
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {/* Weekend Schedule */}
+                  <div className="p-4 rounded-xs bg-[#F8F6F0] border border-[#D8D6CE] border-l-2 border-l-[#B69A64]">
+                    <div className="text-[11px] uppercase tracking-wider font-semibold text-[#8F7441]">
+                      Saturday &amp; Sunday
+                    </div>
+                    <div className="mt-1.5 space-y-1">
+                      <div className="font-serif text-sm font-bold text-[#0B1D30]">
+                        Morning: 10:00 AM – 2:00 PM
+                      </div>
+                      <div className="font-serif text-sm font-bold text-[#0B1D30]">
+                        Evening: 7:00 PM – 10:00 PM
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Weekday Schedule */}
+                  <div className="p-4 rounded-xs bg-[#F8F6F0] border border-[#D8D6CE] border-l-2 border-l-[#142B45]">
+                    <div className="text-[11px] uppercase tracking-wider font-semibold text-[#8F7441]">
+                      Monday – Friday
+                    </div>
+                    <div className="font-serif text-sm font-bold text-[#0B1D30] mt-1.5">
+                      Evening: 7:00 PM – 10:00 PM
+                    </div>
+                    <p className="text-xs text-[#555F6B] mt-1.5 leading-relaxed">
+                      Monday, Tuesday, Wednesday, Thursday, Friday
+                    </p>
+                  </div>
+                </div>
+
+                {/* Priority Appointment Note */}
+                <div className="mt-5 p-3.5 rounded-xs bg-[#142B45] text-[#F8F6F0] flex items-center gap-3 text-xs sm:text-sm">
+                  <svg
+                    className="w-4 h-4 text-[#DFC89B] shrink-0"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                  <span>
+                    <strong className="text-[#DFC89B]">Priority Appointments:</strong>{' '}
+                    You will get an appointment on a priority basis.
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>

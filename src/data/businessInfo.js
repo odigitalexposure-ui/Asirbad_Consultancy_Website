@@ -63,5 +63,5 @@ export const BUSINESS_INFO = {
     url: "https://www.teamdeoskolkata.in/",
   },
 
-  workingHours: "Monday to Saturday: 10:00 AM – 7:00 PM (By Appointment & Direct Consultation)",
+  workingHours: "Sat & Sun: 10:00 AM – 2:00 PM & 7:00 PM – 10:00 PM | Mon – Fri: 7:00 PM – 10:00 PM (Appointments on priority basis)",
 }

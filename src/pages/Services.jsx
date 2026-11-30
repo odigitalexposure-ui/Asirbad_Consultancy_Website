@@ -60,18 +60,21 @@ export default function Services({ onNavigate, onSelectService }) {
             className="mb-12"
           />
 
-          {/* Featured Services Editorial Spotlight with AI Photorealistic Asset */}
+          {/* Featured Services Editorial Spotlight */}
           <div className="mb-14 rounded-xs overflow-hidden border border-[#D8D6CE] bg-[#FFFFFF] shadow-md">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
               <div className="lg:col-span-6 relative overflow-hidden bg-[#0B1D30]">
-                <img
-                  src="/images/taxation-services.webp"
-                  alt="Asirbad Consultancy statutory tax compliance and audit dossiers"
-                  width={1200}
-                  height={800}
-                  loading="lazy"
-                  className="w-full h-auto object-cover hover:scale-102 transition-transform duration-500"
-                />
+                <picture>
+                  <source srcSet="/images/img1.webp" type="image/webp" />
+                  <img
+                    src="/images/img1.png"
+                    alt="Asirbad Consultancy workstations and stacked client tax compliance dossiers"
+                    width={1620}
+                    height={971}
+                    loading="lazy"
+                    className="w-full h-auto object-cover hover:scale-102 transition-transform duration-500"
+                  />
+                </picture>
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0B1D30]/60 via-transparent to-transparent pointer-events-none" />
               </div>
               <div className="lg:col-span-6 p-6 sm:p-10">

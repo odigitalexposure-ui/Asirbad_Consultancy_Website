@@ -3,31 +3,31 @@ import Button from '../common/Button';
 import { BUSINESS_INFO } from '../../data/businessInfo';
 
 export default function Hero({ onNavigate }) {
-  // 3 Curated Slides representing core website sections, auto-sliding every 3 seconds
+  // 3 Curated Slides from our Office Gallery (2 chamber images + 1 consultant portrait), auto-sliding every 3 seconds
   const heroSlides = [
     {
       id: 1,
-      image: '/images/hero-consultancy.webp',
-      alt: 'Taxation and financial advisory ledger at Asirbad Consultancy',
-      tabTitle: 'Income Tax',
-      title: 'Income Tax & Return Filing',
-      caption: 'ITR filings, AIS reconciliation & capital gains advisory',
+      image: '/images/img4.webp',
+      alt: "Principal Consultant's Consultation Desk at Asirbad Consultancy",
+      title: 'Personal Advisory Chambers',
+      caption: 'Direct consultations & statutory review at our Sodepur office',
+      objectPosition: 'object-center',
     },
     {
       id: 2,
-      image: '/images/taxation-services.webp',
-      alt: 'GST compliance and audit dossiers',
-      tabTitle: 'GST Support',
-      title: 'GST Advisory & Returns',
-      caption: 'Monthly GSTR-1, 3B filings & Input Tax Credit verification',
+      image: '/images/img2.webp',
+      alt: 'Tax Return Compilation & Ledger Audit at Asirbad Consultancy',
+      title: 'Tax Return Filing & GST Operations',
+      caption: 'Dedicated team handling ITR filings, ledger audits & GST compliance',
+      objectPosition: 'object-center',
     },
     {
       id: 3,
-      image: '/images/about-consultancy.webp',
-      alt: 'Consultant advisory office in Sodepur, Kolkata',
-      tabTitle: 'Chambers',
-      title: 'Personal Advisory Chambers',
-      caption: 'Direct consultations led by Gobinda Kumar Mukherjee in Sodepur',
+      image: '/images/gobinda-kumar-mukherjee.webp',
+      alt: 'Gobinda Kumar Mukherjee, Owner & Principal Consultant at Asirbad Consultancy',
+      title: 'Gobinda Kumar Mukherjee',
+      caption: 'Owner & Principal Consultant • Direct advisory in Sodepur, Kolkata',
+      objectPosition: 'object-[center_22%]',
     },
   ];
 
@@ -122,7 +122,9 @@ export default function Hero({ onNavigate }) {
                 width={1792}
                 height={1008}
                 loading={index === 0 ? 'eager' : 'lazy'}
-                className={`w-full h-full object-cover object-center transform transition-transform duration-1000 ${
+                className={`w-full h-full object-cover ${
+                  slide.objectPosition || 'object-center'
+                } transform transition-transform duration-1000 ${
                   isActive ? 'scale-100' : 'scale-105'
                 }`}
               />

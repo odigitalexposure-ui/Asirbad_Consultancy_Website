@@ -34,14 +34,17 @@ export default function AboutPreview({ onNavigate }) {
               <div className="absolute -bottom-3 -right-3 w-24 h-24 border-b-2 border-r-2 border-[#B69A64] pointer-events-none hidden sm:block" />
 
               <div className="relative rounded-xs overflow-hidden border border-[#D8D6CE] shadow-lg bg-[#FFFFFF]">
-                <img
-                  src="/images/about-consultancy.webp"
-                  alt="Asirbad Consultancy advisory ledger and pillars of practice"
-                  width={1200}
-                  height={800}
-                  loading="lazy"
-                  className="w-full h-auto object-cover hover:scale-102 transition-transform duration-500"
-                />
+                <picture>
+                  <source srcSet="/images/img5.webp" type="image/webp" />
+                  <img
+                    src="/images/img5.png"
+                    alt="Asirbad Consultancy chamber with client tax files, workstation, and Income Tax statutory books"
+                    width={1619}
+                    height={971}
+                    loading="lazy"
+                    className="w-full h-auto object-cover hover:scale-102 transition-transform duration-500"
+                  />
+                </picture>
 
                 {/* Caption Card */}
                 <div className="p-4 bg-[#FFFFFF] border-t border-[#E9E8E3]">
