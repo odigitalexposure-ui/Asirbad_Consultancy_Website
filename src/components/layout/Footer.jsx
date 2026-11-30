@@ -134,6 +134,7 @@ export default function Footer({ onNavigate }) {
                 <li>• GST Consultancy &amp; Return Filing</li>
                 <li>• Tax Documentation Assistance</li>
                 <li>• Business Taxation Support</li>
+                <li>• Property Registration</li>
               </ul>
             </div>
           </div>

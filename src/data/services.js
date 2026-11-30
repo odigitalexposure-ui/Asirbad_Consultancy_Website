@@ -124,4 +124,19 @@ export const SERVICES_DATA = [
     iconName: "consultation",
     featured: false,
   },
+  {
+    id: "property-registration",
+    title: "Property Registration",
+    shortDescription: "End-to-end documentation, stamp duty assessment, and registration support for residential and commercial property transactions.",
+    fullDescription: "Property transactions involve strict legal documentation, stamp duty valuation, and statutory registration requirements. We assist buyers and sellers with preparing property deeds, verifying title documents, calculating stamp duty and registration fees, and coordinating smooth registration compliance.",
+    involves: [
+      "Verification of sale deeds, gift deeds, and previous chain of title documents",
+      "Calculation of applicable stamp duty, registration fees, and TDS (Section 194-IA) where applicable",
+      "Assistance with e-assessment, property valuation queries, and challan preparation",
+      "Structured compilation of identity, PAN, and property tax records for registration",
+    ],
+    suitableFor: "Homebuyers, property sellers, families transferring inherited assets, and real estate investors",
+    iconName: "property-registration",
+    featured: false,
+  },
 ]
