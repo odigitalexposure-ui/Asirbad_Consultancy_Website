@@ -170,12 +170,20 @@ export default function Footer({ onNavigate }) {
                   <div className="text-xs text-[#B69A64] font-medium uppercase tracking-wider">
                     Telephone
                   </div>
-                  <a
-                    href={BUSINESS_INFO.contact.phoneTel}
-                    className="font-medium text-[#F8F6F0] hover:text-[#DFC89B] transition-colors"
-                  >
-                    {BUSINESS_INFO.contact.phone}
-                  </a>
+                  <div className="flex flex-col space-y-0.5 mt-0.5">
+                    <a
+                      href={BUSINESS_INFO.contact.phoneTel}
+                      className="font-medium text-[#F8F6F0] hover:text-[#DFC89B] transition-colors"
+                    >
+                      +91 {BUSINESS_INFO.contact.phone}
+                    </a>
+                    <a
+                      href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                      className="font-medium text-[#F8F6F0]/90 hover:text-[#DFC89B] transition-colors text-xs"
+                    >
+                      +91 {BUSINESS_INFO.contact.secondaryPhone} (Secondary)
+                    </a>
+                  </div>
                 </div>
               </div>
 

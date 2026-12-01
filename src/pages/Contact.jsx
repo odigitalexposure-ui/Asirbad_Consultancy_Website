@@ -178,13 +178,24 @@ export default function Contact({ onNavigate, preselectedService = '' }) {
                     <div className="text-xs uppercase tracking-wider text-[#B69A64] font-semibold">
                       Telephone / Mobile
                     </div>
-                    <a
-                      href={BUSINESS_INFO.contact.phoneTel}
-                      className="font-serif text-2xl font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors mt-1 block"
-                    >
-                      +91 {BUSINESS_INFO.contact.phone}
-                    </a>
-                    <p className="text-xs text-[#555F6B] mt-1">
+                    <div className="mt-1 space-y-1">
+                      <a
+                        href={BUSINESS_INFO.contact.phoneTel}
+                        className="font-serif text-2xl font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors block"
+                      >
+                        +91 {BUSINESS_INFO.contact.phone}
+                      </a>
+                      <a
+                        href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                        className="font-serif text-lg font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors block"
+                      >
+                        +91 {BUSINESS_INFO.contact.secondaryPhone}{' '}
+                        <span className="text-xs font-sans font-medium text-[#8F7441] uppercase tracking-wider">
+                          (Secondary)
+                        </span>
+                      </a>
+                    </div>
+                    <p className="text-xs text-[#555F6B] mt-2">
                       Available for appointment scheduling and taxation inquiries.
                     </p>
                   </div>

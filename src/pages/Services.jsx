@@ -37,12 +37,22 @@ export default function Services({ onNavigate, onSelectService }) {
                 These services represent proposed capabilities subject to confirmation during direct client engagement.
               </span>
             </div>
-            <a
-              href={BUSINESS_INFO.contact.phoneTel}
-              className="text-[#0B1D30] font-semibold hover:text-[#B69A64] shrink-0"
-            >
-              Call for details: +91 {BUSINESS_INFO.contact.phone}
-            </a>
+            <div className="flex flex-wrap items-center gap-2 shrink-0 text-[#0B1D30] font-semibold">
+              <span>Call for details:</span>
+              <a
+                href={BUSINESS_INFO.contact.phoneTel}
+                className="hover:text-[#B69A64] transition-colors"
+              >
+                +91 {BUSINESS_INFO.contact.phone}
+              </a>
+              <span className="text-[#D8D6CE]">/</span>
+              <a
+                href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                className="hover:text-[#B69A64] transition-colors"
+              >
+                +91 {BUSINESS_INFO.contact.secondaryPhone}
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -271,6 +281,14 @@ export default function Services({ onNavigate, onSelectService }) {
               href={BUSINESS_INFO.contact.phoneTel}
             >
               Call: {BUSINESS_INFO.contact.phone}
+            </Button>
+
+            <Button
+              variant="outlineLight"
+              size="lg"
+              href={BUSINESS_INFO.contact.secondaryPhoneTel}
+            >
+              Call: {BUSINESS_INFO.contact.secondaryPhone}
             </Button>
           </div>
         </div>

@@ -205,12 +205,21 @@ export default function About({ onNavigate }) {
                     <span className="text-xs text-[#8F7441] font-semibold uppercase tracking-wider block">
                       Direct Consultation
                     </span>
-                    <a
-                      href={BUSINESS_INFO.contact.phoneTel}
-                      className="font-serif text-base font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
-                    >
-                      +91 {BUSINESS_INFO.contact.phone}
-                    </a>
+                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                      <a
+                        href={BUSINESS_INFO.contact.phoneTel}
+                        className="font-serif text-base font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
+                      >
+                        +91 {BUSINESS_INFO.contact.phone}
+                      </a>
+                      <span className="text-[#D8D6CE]">/</span>
+                      <a
+                        href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                        className="font-serif text-sm font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
+                      >
+                        +91 {BUSINESS_INFO.contact.secondaryPhone}
+                      </a>
+                    </div>
                   </div>
 
                   <Button
@@ -299,6 +308,14 @@ export default function About({ onNavigate }) {
               href={BUSINESS_INFO.contact.phoneTel}
             >
               Call: {BUSINESS_INFO.contact.phone}
+            </Button>
+
+            <Button
+              variant="outlineLight"
+              size="lg"
+              href={BUSINESS_INFO.contact.secondaryPhoneTel}
+            >
+              Call: {BUSINESS_INFO.contact.secondaryPhone}
             </Button>
           </div>
         </div>

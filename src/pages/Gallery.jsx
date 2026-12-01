@@ -420,6 +420,14 @@ export default function Gallery({ onNavigate }) {
             >
               Call: {BUSINESS_INFO.contact.phone}
             </Button>
+
+            <Button
+              variant="outlineLight"
+              size="lg"
+              href={BUSINESS_INFO.contact.secondaryPhoneTel}
+            >
+              Call: {BUSINESS_INFO.contact.secondaryPhone}
+            </Button>
           </div>
         </div>
       </section>

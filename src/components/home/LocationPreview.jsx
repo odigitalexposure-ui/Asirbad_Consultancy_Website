@@ -43,6 +43,12 @@ export default function LocationPreview({ onNavigate }) {
                   >
                     +91 {BUSINESS_INFO.contact.phone}
                   </a>
+                  <a
+                    href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                    className="text-xs font-semibold text-[#555F6B] hover:text-[#B69A64] transition-colors mt-0.5 block"
+                  >
+                    +91 {BUSINESS_INFO.contact.secondaryPhone} (Secondary)
+                  </a>
                 </div>
 
                 <div className="p-3.5 rounded-xs bg-[#FFFFFF] border border-[#D8D6CE]">

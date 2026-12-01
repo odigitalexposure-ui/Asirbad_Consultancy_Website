@@ -30,8 +30,8 @@ export default function ContactCTA({ onNavigate }) {
         </p>
 
         {/* Phone Highlight */}
-        <div className="mt-6 inline-block py-2 px-4 rounded-xs bg-[#142B45] border border-[#B69A64]/40">
-          <span className="text-xs text-[#DFC89B] uppercase tracking-wider mr-2">
+        <div className="mt-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 py-2.5 px-5 rounded-xs bg-[#142B45] border border-[#B69A64]/40">
+          <span className="text-xs text-[#DFC89B] uppercase tracking-wider">
             Direct Helpline:
           </span>
           <a
@@ -39,6 +39,13 @@ export default function ContactCTA({ onNavigate }) {
             className="font-serif text-lg sm:text-xl font-bold text-[#F8F6F0] hover:text-[#DFC89B] transition-colors"
           >
             +91 {BUSINESS_INFO.contact.phone}
+          </a>
+          <span className="text-[#B69A64]/60">|</span>
+          <a
+            href={BUSINESS_INFO.contact.secondaryPhoneTel}
+            className="font-serif text-base sm:text-lg font-bold text-[#F8F6F0]/90 hover:text-[#DFC89B] transition-colors"
+          >
+            +91 {BUSINESS_INFO.contact.secondaryPhone}
           </a>
         </div>
 

@@ -94,14 +94,10 @@ export default function Header({ currentPage, onNavigate }) {
           </nav>
 
           {/* Right Desktop CTA */}
-          <div className="hidden md:flex items-center gap-4">
-            <a
-              href={BUSINESS_INFO.contact.phoneTel}
-              className="text-xs font-semibold text-[#0B1D30] hover:text-[#B69A64] tracking-wider transition-colors flex items-center gap-1.5"
-              title="Call Asirbad Consultancy"
-            >
+          <div className="hidden md:flex items-center gap-3 lg:gap-4">
+            <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0B1D30] tracking-wider">
               <svg
-                className="w-3.5 h-3.5 text-[#B69A64]"
+                className="w-3.5 h-3.5 text-[#B69A64] shrink-0"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -113,8 +109,24 @@ export default function Header({ currentPage, onNavigate }) {
                   d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
                 />
               </svg>
-              <span>{BUSINESS_INFO.contact.phone}</span>
-            </a>
+              <div className="flex flex-col leading-tight lg:flex-row lg:items-center lg:gap-1.5">
+                <a
+                  href={BUSINESS_INFO.contact.phoneTel}
+                  className="hover:text-[#B69A64] transition-colors"
+                  title="Call Primary Number"
+                >
+                  {BUSINESS_INFO.contact.phone}
+                </a>
+                <span className="hidden lg:inline text-[#D8D6CE]">/</span>
+                <a
+                  href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                  className="hover:text-[#B69A64] transition-colors text-[11px] lg:text-xs text-[#555F6B] lg:text-[#0B1D30]"
+                  title="Call Secondary Number"
+                >
+                  {BUSINESS_INFO.contact.secondaryPhone}
+                </a>
+              </div>
+            </div>
 
             <Button
               variant="primary"
@@ -221,25 +233,47 @@ export default function Header({ currentPage, onNavigate }) {
                 Contact Us
               </Button>
 
-              <a
-                href={BUSINESS_INFO.contact.phoneTel}
-                className="flex items-center justify-center gap-2 py-2.5 text-xs font-semibold tracking-wider uppercase text-[#DFC89B] border border-[#B69A64]/40 hover:bg-[#B69A64]/10 transition-colors"
-              >
-                <svg
-                  className="w-4 h-4 text-[#B69A64]"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
+              <div className="grid grid-cols-2 gap-2">
+                <a
+                  href={BUSINESS_INFO.contact.phoneTel}
+                  className="flex items-center justify-center gap-1.5 py-2.5 text-xs font-semibold tracking-wider uppercase text-[#DFC89B] border border-[#B69A64]/40 hover:bg-[#B69A64]/10 transition-colors"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                  />
-                </svg>
-                Call: {BUSINESS_INFO.contact.phone}
-              </a>
+                  <svg
+                    className="w-3.5 h-3.5 text-[#B69A64]"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                  {BUSINESS_INFO.contact.phone}
+                </a>
+
+                <a
+                  href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                  className="flex items-center justify-center gap-1.5 py-2.5 text-xs font-semibold tracking-wider uppercase text-[#DFC89B] border border-[#B69A64]/40 hover:bg-[#B69A64]/10 transition-colors"
+                >
+                  <svg
+                    className="w-3.5 h-3.5 text-[#B69A64]"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                  {BUSINESS_INFO.contact.secondaryPhone}
+                </a>
+              </div>
             </div>
           </nav>
         </div>

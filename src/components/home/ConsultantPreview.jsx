@@ -77,12 +77,21 @@ export default function ConsultantPreview({ onNavigate }) {
                 <span className="text-xs text-[#8F7441] uppercase tracking-wider font-semibold block">
                   Direct Line
                 </span>
-                <a
-                  href={BUSINESS_INFO.contact.phoneTel}
-                  className="font-serif text-lg font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
-                >
-                  +91 {BUSINESS_INFO.contact.phone}
-                </a>
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <a
+                    href={BUSINESS_INFO.contact.phoneTel}
+                    className="font-serif text-lg font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
+                  >
+                    +91 {BUSINESS_INFO.contact.phone}
+                  </a>
+                  <span className="text-[#D8D6CE]">/</span>
+                  <a
+                    href={BUSINESS_INFO.contact.secondaryPhoneTel}
+                    className="font-serif text-base font-bold text-[#0B1D30] hover:text-[#B69A64] transition-colors"
+                  >
+                    +91 {BUSINESS_INFO.contact.secondaryPhone}
+                  </a>
+                </div>
               </div>
 
               <div>
